@@ -17,3 +17,5 @@
 ## 7. Site recognizes users' favorite restaurants (10/2)
 
 ## 8. Production README (10/3)
+
+## TBD: Restaurant suggestions and rewards points

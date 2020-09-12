@@ -1,3 +1,5 @@
+
+
 # **MVP CHECKLIST**
 
 ## 1. Create skeleton, repo, MVP checklist, schema (exp. 9/14)

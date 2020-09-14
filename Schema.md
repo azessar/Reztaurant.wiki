@@ -20,7 +20,8 @@
 | name        | string    | not null                  |
 | owner_id    | integer   | not null, indexed         |
 | cuisine     | string    | not null, ($, $$, $$$)    |
-| price       | string    | not null, indexed, unique |
+| price       | string    | not null                  |
+| description | text      | not null                  |
 | city        | string    | not null                  |
 | state       | string    | not null                  |
 

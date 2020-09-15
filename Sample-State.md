@@ -63,10 +63,14 @@
         rating: 1
       }
     }
-  }
-},
-  ui: {},
-  errors: {},
+  },
+  ui: {
+    modal: 'change'/'cancel'
+  },
+  errors: {
+    login: ['Username and password do not match.'],
+    existingRes: ['You cannot make a reservation with an existing reservation at the same time.']
+  },
   session: { currentUserId: 2 }
 }
 

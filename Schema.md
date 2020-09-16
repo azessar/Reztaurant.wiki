@@ -27,6 +27,7 @@
 | cuisine     | array     | not null (can have 1+)    |
 | description | text      | not null                  |
 | capacity    | integer   | not null                  |
+| images      | array     | not null                  |
 | hours       | array     | not null                  |
 | address     | string    | not null                  |
 | city        | string    | not null                  |

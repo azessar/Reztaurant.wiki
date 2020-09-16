@@ -6,15 +6,21 @@
         id: 1
         username: 'zesstysauce'
         email: 'zess@gmail.com'
-        currentReservations: [1,3]
-        restaurantsOwned: [2]
+        firstName: 'Andrew'
+        lastName: 'Zephyr'
+        prevReservations: [1,3]
+        currentReservation: [9]
+        restaurantsOwned: [2,7]
         authoredReviews: [3]
       },
       2: {
         id: 2
         username: 'azessar'
         email: 'andrew@northwestern.edu'
-        currentReservations: [2]
+        firstName: 'Andre'
+        lastName: 'Zessberger'
+        prevReservations: [2]
+        currentReservation: []
         restaurantsOwned: [1]
         authoredReviews: [1]
       }
@@ -27,6 +33,7 @@
         cuisine: 'steakhouse'
         price: '$$$'
         description: 'New vegan menu.'
+        address: '123 Road St'
         city: 'Chicago'
         state: 'IL'
       },
@@ -37,6 +44,7 @@
         cuisine: 'Italian'
         price: '$$'
         description: 'We literally only serve spumoni.'
+        address: '321 Street Rd'
         city: 'Chicago'
         state: 'IL'
       }

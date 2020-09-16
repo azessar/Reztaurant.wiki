@@ -5,11 +5,11 @@
 | Column Name     | Data Type | Details                   |
 |-----------------|-----------|---------------------------|
 | id              | integer   | not null, primary key     |
-| username        | string    | not null                  |
+| username        | string    | not null, unique                  |
 | first_name      | string    | not null                  |
 | account_type    | string    | "business"/"dining"       |
 | last_name       | string    | not null                  |
-| email           | string    | not null                  |
+| email           | string    | not null, unique                  |
 | primary_location| string    | not null                  |
 | password_digest | string    | not null                  |
 | session_token   | string    | not null, indexed, unique |

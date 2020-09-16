@@ -27,6 +27,7 @@
 | cuisine     | array     | not null (can have 1+)    |
 | description | text      | not null                  |
 | capacity    | integer   | not null                  |
+| byo         | boolean   | not null                  |
 | images      | array     | not null                  |
 | hours       | array     | not null                  |
 | reservations| array     | not null                  |

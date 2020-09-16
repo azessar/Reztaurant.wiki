@@ -22,10 +22,13 @@
 |-------------|-----------|---------------------------|
 | id          | integer   | not null, primary key     |
 | name        | string    | not null                  |
-| owner_id    | integer   | not null, indexed         |
+| owner_id    | integer   | not null, indexed, foreign|
 | price       | string    | not null, ($, $$, $$$)    |
 | cuisine     | array     | not null (can have 1+)    |
 | description | text      | not null                  |
+| capacity    | integer   | not null                  |
+| hours       | array     | not null                  |
+| address     | string    | not null                  |
 | city        | string    | not null                  |
 | state       | string    | not null                  |
 | created_at  | datetime  | not null                  |
@@ -36,8 +39,8 @@
 | Column Name   | Data Type | Details               |
 |---------------|-----------|-----------------------|
 | id            | integer   | not null, primary key |
-| user_id       | integer   | not null, indexed     |
-| restaurant_id | integer   | not null, indexed     |
+| user_id       | integer   | not null, indexed, foreign|
+| restaurant_id | integer   | not null, indexed, foreign     |
 | date          | date      | not null              |
 | time          | time      | not null              |
 | party_size    | integer   | not null              |
@@ -50,9 +53,7 @@
 | Column Name    | Data Type | Details               |
 |----------------|-----------|-----------------------|
 | id             | integer   | not null, primary key |
-| user_id        | integer   | not null, indexed     |
-| restaurant_id  | integer   | not null, indexed     |
-| reservation_id | integer   | not null, indexed     |
+| reservation_id | integer   | not null, indexed, foreign     |
 | review         | text      | optional              |
 | rating         | integer   | not null (out of 5)   |
 | created_at     | datetime  | not null              |

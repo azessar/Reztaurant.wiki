@@ -29,6 +29,7 @@
 | capacity    | integer   | not null                  |
 | images      | array     | not null                  |
 | hours       | array     | not null                  |
+| reservations| array     | not null                  |
 | address     | string    | not null                  |
 | city        | string    | not null                  |
 | state       | string    | not null                  |

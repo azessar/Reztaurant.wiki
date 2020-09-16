@@ -1,31 +1,37 @@
 # Schema
 
-## Users
+## users
 
 | Column Name     | Data Type | Details                   |
 |-----------------|-----------|---------------------------|
 | id              | integer   | not null, primary key     |
-| username        | string    | not null, indexed, unique |
-| email           | string    | not null, indexed, unique |
+| username        | string    | not null                  |
+| first_name      | string    | not null                  |
+| account_type    | string    | "business"/"dining"       |
+| last_name       | string    | not null                  |
+| email           | string    | not null                  |
+| primary_location| string    | not null                  |
 | password_digest | string    | not null                  |
 | session_token   | string    | not null, indexed, unique |
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
 
-## Restaurants
+## restaurants
 
 | Column Name | Data Type | Details                   |
 |-------------|-----------|---------------------------|
 | id          | integer   | not null, primary key     |
 | name        | string    | not null                  |
 | owner_id    | integer   | not null, indexed         |
-| cuisine     | string    | not null, ($, $$, $$$)    |
-| price       | string    | not null                  |
+| price       | string    | not null, ($, $$, $$$)    |
+| cuisine     | array     | not null (can have 1+)    |
 | description | text      | not null                  |
 | city        | string    | not null                  |
 | state       | string    | not null                  |
+| created_at  | datetime  | not null                  |
+| updated_at  | datetime  | not null                  |
 
-## Reservations
+## reservations
 
 | Column Name   | Data Type | Details               |
 |---------------|-----------|-----------------------|
@@ -36,8 +42,10 @@
 | time          | time      | not null              |
 | party_size    | integer   | not null              |
 | requests      | text      | optional              |
+| created_at    | datetime  | not null              |
+| updated_at    | datetime  | not null              |
 
-## Reviews
+## reviews
 
 | Column Name    | Data Type | Details               |
 |----------------|-----------|-----------------------|
@@ -47,3 +55,5 @@
 | reservation_id | integer   | not null, indexed     |
 | review         | text      | optional              |
 | rating         | integer   | not null (out of 5)   |
+| created_at     | datetime  | not null              |
+| updated_at     | datetime  | not null              |

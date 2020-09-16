@@ -11,6 +11,7 @@
 | last_name       | string    | not null                  |
 | email           | string    | not null, unique                  |
 | primary_location| string    | not null                  |
+| prev_reservations| array    | not null                  |
 | password_digest | string    | not null                  |
 | session_token   | string    | not null, indexed, unique |
 | created_at      | datetime  | not null                  |

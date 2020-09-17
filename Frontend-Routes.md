@@ -18,7 +18,6 @@ These routes will render between NavBar and Footer:
 * ```/restaurants/:restaurantId```
   * RestaurantProfile
   * ReservationsForm
-  * ReservationsIndex
   * ReviewsIndex
   * ReviewsForm
 

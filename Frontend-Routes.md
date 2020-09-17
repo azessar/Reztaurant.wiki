@@ -1,5 +1,5 @@
 Components:
-
+```
 * Root
   * App
     * NavBar
@@ -25,3 +25,4 @@ These routes will render between NavBar and Footer:
 * /users/:userId
   * PreviousReservations
   * CurrentReservation
+```

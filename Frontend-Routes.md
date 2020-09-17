@@ -8,14 +8,14 @@ Components:
 
 These routes will render between NavBar and Footer:
 
-* /
+* ```/```
   * Splash page - restaurant search
-* /login
+* ```/login```
   * LoginForm
-* /signin
+* ```/signin```
   * SigninForm
 
-* /restaurants/:restaurantId
+* ```/restaurants/:restaurantId```
   * RestaurantProfile
   * ReservationsForm
   * ReservationsIndex

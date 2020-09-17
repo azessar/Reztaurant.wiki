@@ -12,8 +12,8 @@ These routes will render between NavBar and Footer:
   * Splash page - restaurant search
 * ```/login```
   * LoginForm
-* ```/signin```
-  * SigninForm
+* ```/signup```
+  * SignupForm
 
 * ```/restaurants/:restaurantId```
   * RestaurantProfile

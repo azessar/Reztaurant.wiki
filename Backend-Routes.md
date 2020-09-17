@@ -8,7 +8,7 @@
 
 ### users
 
-* GET /api/users - displays user's reservations and account info (or restaurants owned depending on account type)
+* GET /api/users/:id - displays user's reservations and account info (or restaurants owned depending on account type)
 * POST /api/users - create an account
 * PATCH /api/users/:id - edit user info (like address, name, location, etc.)
 
@@ -19,23 +19,22 @@
 
 ### restaurants
 
-* GET /api/restaurants - displays relevant restaurants from a search, filtered by relevant preferences
+* GET /api/restaurants - displays relevant restaurants from a filtered search
 * GET /api/restaurants/:id - displays restaurant
-* POST /api/restaurants - creates restaurant
-* PATCH /api/restaurants/:id - edits restaurant
-* DELETE /api/restaurants/:id - removes restaurant
+* POST /api/restaurants - creates restaurant (bonus)
+* PATCH /api/restaurants/:id - edits restaurant (bonus)
+* DELETE /api/restaurants/:id - removes restaurant (bonus)
 
 ### reservations
 
 * POST /api/reservations - creates reservation
 * PATCH /api/reservations/:id - edits reservation
 * DELETE /api/reservations/:id - cancels reservation
-* GET /api/users/:id/reservations - shows a user's reservations
-* GET /api/restaurants/:id/reservations - shows a restaurant's reservations
+* GET /api/restaurants/:id/reservations - displays a restaurant's booked reservations (bonus, for owners)
 
 ### reviews
 
 * POST /api/reviews - creates review
 * PATCH /api/reviews/:id - edits review
-* DELETE /api/reviews/:id - cancels review
+* DELETE /api/reviews/:id - deletes review
 * GET /api/restaurants/:id/reviews - shows a restaurant's reviews

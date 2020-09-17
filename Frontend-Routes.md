@@ -15,7 +15,7 @@ These routes will render between NavBar and Footer:
 * ```/signup```
   * SignupForm
 
-* ```/restaurants/``` -- filtered search results
+* ```/restaurants``` -- filtered search results
   * FilteredRestaurantIndex
 
 * ```/restaurants/:restaurantId```

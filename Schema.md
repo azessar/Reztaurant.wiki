@@ -5,7 +5,6 @@
 | Column Name     | Data Type | Details                   |
 |-----------------|-----------|---------------------------|
 | id              | integer   | not null, primary key     |
-| username        | string    | not null, unique                  |
 | first_name      | string    | not null                  |
 | account_type    | string    | "business"/"dining"       |
 | last_name       | string    | not null                  |

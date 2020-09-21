@@ -7,6 +7,7 @@
         email: 'zess@gmail.com'
         firstName: 'Andrew'
         lastName: 'Zephyr'
+        primaryDiningLocation: 'Chicago'
         prevReservations: [1,3]
         currentReservation: [9]
         restaurantsOwned: [2,7]
@@ -17,6 +18,7 @@
         email: 'andrew@northwestern.edu'
         firstName: 'Andre'
         lastName: 'Zessberger'
+        primaryDiningLocation: 'New York'
         prevReservations: [2]
         currentReservation: []
         restaurantsOwned: [1]

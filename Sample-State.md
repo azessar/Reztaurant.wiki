@@ -4,7 +4,6 @@
     users: {
       1: {
         id: 1
-        username: 'zesstysauce'
         email: 'zess@gmail.com'
         firstName: 'Andrew'
         lastName: 'Zephyr'
@@ -15,7 +14,6 @@
       },
       2: {
         id: 2
-        username: 'azessar'
         email: 'andrew@northwestern.edu'
         firstName: 'Andre'
         lastName: 'Zessberger'

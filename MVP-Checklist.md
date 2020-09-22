@@ -4,12 +4,6 @@
 
 ## 2. Hosting on Heroku (9/21, 1 day)
 
-## 3. New account creation (9/23, 2 days)
-* Sign up, sign in, and log out functionality enabled
-* Demo user functionality enabled
-* Users can sign in with email or phone number
-* Users must be signed in to make, change, and cancel reservations
-
 ## 4. Create restaurants (9/25, 1.5 days)
 * Users can create their own restaurants (that is, actual restaurant owners with proper credentials)
 * Users can upload pictures and reservation times for their own restaurants
@@ -37,3 +31,8 @@
 ## 9. Production README (10/3)
 
 ## TBD: Restaurant suggestions and rewards points
+## TBD: New account creation (9/23, 2 days)
+* Sign up, sign in, and log out functionality enabled
+* Demo user functionality enabled
+* Users can sign in with email or phone number
+* Users must be signed in to make, change, and cancel reservations

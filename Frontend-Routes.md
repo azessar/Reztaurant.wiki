@@ -9,7 +9,11 @@ Components:
 These routes will render between NavBar and Footer:
 
 * ```/```
-  * Splash page - restaurant search
+  * Splash page
+    * LocationDropdown
+    * SessionNav
+    * ReservationSearch
+    * CategorizedSuggestions
 * ```/login```
   * LoginForm
 * ```/signup```

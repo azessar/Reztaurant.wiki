@@ -6,7 +6,6 @@
 |-----------------|-----------|---------------------------|
 | id              | integer   | not null, primary key     |
 | first_name      | string    | not null                  |
-| account_type    | string    | "business"/"dining"       |
 | last_name       | string    | not null                  |
 | email           | string    | not null, unique                  |
 | primary_dining_location| string    | not null                  |

@@ -24,10 +24,11 @@
 | cuisine     | array     | not null (can have 1+)    |
 | description | text      | not null                  |
 | capacity    | integer   | not null                  |
+| latitude    | string    | not null                  |
+| longitude   | string    | not null                  |
 | byo         | boolean   | not null                  |
 | images      | array     | not null                  |
 | hours       | array     | not null                  |
-| reservations| array     | not null                  |
 | address     | string    | not null                  |
 | city        | string    | not null                  |
 | state       | string    | not null                  |
@@ -58,3 +59,5 @@
 | rating         | integer   | not null (out of 5)   |
 | created_at     | datetime  | not null              |
 | updated_at     | datetime  | not null              |
+
+## Need to make: cuisines table, locations table, hours table

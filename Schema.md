@@ -21,7 +21,6 @@
 |-------------|-----------|---------------------------|
 | id          | integer   | not null, primary key     |
 | name        | string    | not null                  |
-| owner_id    | integer   | not null, indexed, foreign|
 | price       | string    | not null, ($, $$, $$$)    |
 | cuisine     | array     | not null (can have 1+)    |
 | description | text      | not null                  |

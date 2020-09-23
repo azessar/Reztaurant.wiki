@@ -7,7 +7,7 @@
 ## 3: New account creation (9/24, 3 days)
 * Sign up, sign in, and log out functionality enabled
 * Demo user functionality enabled
-* Users can sign in with email or phone number
+* Users can sign in with email
 * Users must be signed in to make, change, and cancel reservations
 
 ## 4. Search Restaurants (9/26, 2 days)

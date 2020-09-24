@@ -27,7 +27,6 @@
 | latitude    | string    | not null                  |
 | longitude   | string    | not null                  |
 | byo         | boolean   | not null                  |
-| images      | array     | not null                  |
 | hours       | array     | not null                  |
 | address     | string    | not null                  |
 | city        | string    | not null                  |

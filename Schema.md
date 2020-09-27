@@ -26,7 +26,6 @@
 | capacity    | integer   | not null                  |
 | latitude    | string    | not null                  |
 | longitude   | string    | not null                  |
-| byo         | boolean   | not null                  |
 | open_time       | time     | not null                  |
 | close_time       | time     | not null                  |
 | address     | string    | not null                  |

@@ -27,7 +27,8 @@
 | latitude    | string    | not null                  |
 | longitude   | string    | not null                  |
 | byo         | boolean   | not null                  |
-| hours       | array     | not null                  |
+| open_hour       | time     | not null                  |
+| close_hour       | time     | not null                  |
 | address     | string    | not null                  |
 | city        | string    | not null                  |
 | state       | string    | not null                  |
